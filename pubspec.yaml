@@ -1,0 +1,22 @@
+name: queue_analyzer_app
+description: Aplicación para el análisis de sistemas de colas (M/M/1 y M/M/s).
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.1
+  pdf: ^3.10.7
+  printing: ^5.11.1
+  google_fonts: ^6.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
